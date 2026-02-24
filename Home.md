@@ -1,1 +1,0 @@
-This wiki serves as the documentation center for the Modular Paint Stack system.
