@@ -28,17 +28,17 @@ Note: Liquitex paints are stored standing rather than hanging.
 |--------------------|-------|----------|--------------------|
 | Soft Body Acrylic  | 59ml  | 41mm     | 20mm               | 
 
-### ShinHan
-
-| Line                            | Size | Neck diameter | Neck height |
-|---------------------------------|------|---------------|-------------|
-| Professional Designer's Gouache | 15ml | 12mm          | 3.8mm       |
-
 ### Schmincke
 
 | Line            | Size | Neck diameter | Neck height |
 |-----------------|------|---------------|-------------|
 | Horadam Gouache | 15ml | 8.5mm         | 2.7mm       |
+
+### ShinHan
+
+| Line                            | Size | Neck diameter | Neck height |
+|---------------------------------|------|---------------|-------------|
+| Professional Designer's Gouache | 15ml | 12mm          | 3.8mm       |
 
 ### Winsor & Newton
 
