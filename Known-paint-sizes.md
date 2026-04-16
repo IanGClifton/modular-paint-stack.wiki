@@ -44,11 +44,11 @@ Note: Liquitex paints are stored standing rather than hanging.
 
 | Line                 | Size  | Neck diameter | Neck height |
 |----------------------|-------|---------------|-------------|
+| Designers Gouache    | 14ml  | 13.2mm        | 3.0mm       |
+| Designers Gouache    | 37ml  | 13.2mm        | 3.0mm       |
 | Galeria Acrylic      | 60ml  | 16.8mm        | 6.0mm       |
 | Galeria Acrylic      | 200ml | 20.8mm        | 4.8mm       |
 | Professional Acrylic | 60ml  | 13.4mm        | 3.0mm       |
 | Professional Acrylic | 200ml | 20.8mm        | 4.8mm       |
-| Designers Gouache    | 14ml  | 13.2mm        | 3.0mm       |
-| Designers Gouache    | 37ml  | 13.2mm        | 3.0mm       |
 
 
