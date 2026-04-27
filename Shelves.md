@@ -12,6 +12,8 @@ Most paint tubes can hang, so there is a specific script for generating cutouts.
 
 Standing paint shelves are plain shelves that have supports added for standing paint tubes and paint bottles such as Liquitex Heavy Body Acrylics and Liquitex Soft Body Acrylics. These shelves can be used with the supports at the top of the sides like other shelves, but using lower side supports can be more space-efficient.
 
+<img width="960" height="267" alt="standing paint shelves" src="https://github.com/user-attachments/assets/ea18414f-9bc6-450b-a17c-934e45bdd079" />
+
 ### Gridfinity shelves
 
 There are two types of Gridfinity shelves: solid and skeleton. A solid shelf is basically just a shelf with a Gridfinity base added on top. This uses more filament and is only necessary for heavier storage. The skeleton version replaces the main part of the shelf with a Gridfinity base. This is suitable for light and medium duty applications and saves some filament.
@@ -21,3 +23,6 @@ There are two types of Gridfinity shelves: solid and skeleton. A solid shelf is 
 ### Paint brush shelves
 
 Paint brush shelves take a plain shelf and cut holes in it to allow paint brushes to slide in.
+
+<img width="960" height="494" alt="paint brush shelves" src="https://github.com/user-attachments/assets/57a158b1-a2d5-44c0-9465-35c5ad79a299" />
+
